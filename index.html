@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolução do Transporte no Escoamento da Safra | Brasil</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-zinc-950 text-zinc-200">
+
+    <!-- Navbar -->
+    <nav class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-emerald-600 rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-truck text-white text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-bold text-2xl tracking-tighter">Escoamento</span>
+                        <span class="font-semibold text-emerald-500">Safra</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-x-9 text-sm font-medium">
+                    <a href="#introducao" class="hover:text-emerald-400 transition-colors">Introdução</a>
+                    <a href="#escoamento" class="hover:text-emerald-400 transition-colors">O que é Escoamento?</a>
+                    <a href="#evolucao" class="hover:text-emerald-400 transition-colors">Evolução</a>
+                    <a href="#avancos" class="hover:text-emerald-400 transition-colors">Avanços</a>
+                    <a href="#desafios" class="hover:text-emerald-400 transition-colors">Desafios</a>
+                    <a href="#perspectivas" class="hover:text-emerald-400 transition-colors">Perspectivas</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden w-11 h-11 flex items-center justify-center text-zinc-400 hover:text-white">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-zinc-900 border-t border-zinc-800 px-6 py-6">
+            <div class="flex flex-col gap-y-4 text-sm font-medium">
+                <a href="#introducao" class="mobile-link py-1">Introdução</a>
+                <a href="#escoamento" class="mobile-link py-1">O que é Escoamento?</a>
+                <a href="#evolucao" class="mobile-link py-1">Evolução</a>
+                <a href="#avancos" class="mobile-link py-1">Avanços</a>
+                <a href="#desafios" class="mobile-link py-1">Desafios</a>
+                <a href="#perspectivas" class="mobile-link py-1">Perspectivas</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-zinc-900 pt-16 pb-24 border-b border-zinc-800">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="inline-flex items-center gap-x-2 bg-zinc-800 text-emerald-400 text-xs font-semibold tracking-[1.5px] px-5 py-2 rounded-3xl mb-6">
+                <i class="fa-solid fa-leaf"></i>
+                <span>AGRONEGÓCIO BRASILEIRO</span>
+            </div>
+            
+            <h1 class="text-6xl md:text-7xl font-bold tracking-tighter leading-none mb-6">
+                Evolução do Transporte<br>
+                no Escoamento da Safra
+            </h1>
+            <p class="max-w-2xl mx-auto text-xl text-zinc-400 mb-10">
+                Avanços e desafios no Brasil — da dependência rodoviária à integração multimodal
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#introducao" 
+                   class="inline-flex items-center justify-center gap-x-3 bg-emerald-600 hover:bg-emerald-700 transition-all text-white font-semibold px-9 py-4 rounded-3xl text-lg">
+                    <span>Explorar o conteúdo</span>
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="#evolucao" 
+                   class="inline-flex items-center justify-center gap-x-3 border border-zinc-700 hover:bg-zinc-900 transition-all font-semibold px-9 py-4 rounded-3xl text-lg">
+                    Ver evolução dos modais
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introdução -->
+    <section id="introducao" class="max-w-5xl mx-auto px-6 pt-20 pb-16">
+        <div class="max-w-3xl">
+            <div class="flex items-center gap-x-3 mb-4">
+                <div class="w-8 h-px bg-emerald-600"></div>
+                <span class="uppercase tracking-[2px] text-emerald-500 text-xs font-bold">Contexto</span>
+            </div>
+            <h2 class="text-5xl font-bold tracking-tighter mb-8">Introdução</h2>
+            
+            <div class="prose prose-invert text-lg text-zinc-300 space-y-6">
+                <p>O agronegócio é um dos setores mais importantes da economia brasileira, responsável por grande parte das exportações e pela geração de empregos. Com o crescimento constante da produção agrícola, especialmente de soja, milho e algodão, o transporte da safra tornou-se um dos principais desafios do país.</p>
+                
+                <p>O escoamento da produção depende de uma logística eficiente para levar os produtos das fazendas até os centros consumidores e os portos de exportação.</p>
+                
+                <p>Ao longo das últimas décadas, o Brasil passou por avanços importantes nos sistemas de transporte, porém ainda enfrenta dificuldades relacionadas à infraestrutura, custos e dependência do modal rodoviário.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- O que é Escoamento da Safra -->
+    <section id="escoamento" class="bg-zinc-900 py-16 border-y border-zinc-800">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="max-w-3xl mb-12">
+                <div class="flex items-center gap-x-3 mb-4">
+                    <div class="w-8 h-px bg-emerald-600"></div>
+                    <span class="uppercase tracking-[2px] text-emerald-500 text-xs font-bold">Conceito</span>
+                </div>
+                <h2 class="text-5xl font-bold tracking-tighter">O que é Escoamento da Safra?</h2>
+            </div>
+
+            <div class="grid md:grid-cols-5 gap-8">
+                <div class="md:col-span-3 text-lg text-zinc-300">
+                    <p class="mb-6">O escoamento da safra é o processo de transporte da produção agrícola desde as propriedades rurais até os armazéns, indústrias, centros de distribuição ou portos de exportação.</p>
+                    
+                    <p>Esse transporte pode acontecer por diferentes modais:</p>
+                </div>
+                
+                <div class="md:col-span-2">
+                    <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8">
+                        <ul class="space-y-4 text-[15px]">
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-truck text-emerald-500 w-5"></i> <span>Rodoviário (caminhões)</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-train text-emerald-500 w-5"></i> <span>Ferroviário (trens)</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-ship text-emerald-500 w-5"></i> <span>Hidroviário (rios e barcaças)</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-water text-emerald-500 w-5"></i> <span>Marítimo (navios)</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-plane text-emerald-500 w-5"></i> <span>Aéreo (menos utilizado)</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Evolução do Transporte -->
+    <section id="evolucao" class="max-w-6xl mx-auto px-6 pt-20 pb-16">
+        <div class="text-center mb-14">
+            <div class="flex items-center justify-center gap-x-3 mb-4">
+                <div class="w-8 h-px bg-emerald-600"></div>
+                <span class="uppercase tracking-[2px] text-emerald-500 text-xs font-bold">Histórico</span>
+                <div class="w-8 h-px bg-emerald-600"></div>
+            </div>
+            <h2 class="text-5xl font-bold tracking-tighter">Evolução do Transporte</h2>
+            <p class="text-zinc-400 mt-3 text-lg">Como o Brasil tem evoluído na logística do agronegócio</p>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex flex-wrap gap-2 mb-8 border-b border-zinc-800 pb-1">
+            <button onclick="showTab(0)" class="tab-btn active px-6 py-2.5 rounded-3xl text-sm font-semibold" data-tab="0">Rodoviário</button>
+            <button onclick="showTab(1)" class="tab-btn px-6 py-2.5 rounded-3xl text-sm font-semibold" data-tab="1">Ferroviário</button>
+            <button onclick="showTab(2)" class="tab-btn px-6 py-2.5 rounded-3xl text-sm font-semibold" data-tab="2">Hidroviário</button>
+            <button onclick="showTab(3)" class="tab-btn px-6 py-2.5 rounded-3xl text-sm font-semibold" data-tab="3">Portos Arco Norte</button>
+        </div>
+
+        <!-- Tab Contents -->
+        <div id="tab-0" class="tab-content">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold text-3xl tracking-tight mb-4 flex items-center gap-x-3">
+                        <i class="fa-solid fa-truck text-emerald-500"></i> 
+                        Predomínio do Transporte Rodoviário
+                    </h3>
+                    <p class="text-zinc-400">Durante muitos anos, o Brasil investiu principalmente em rodovias. Por isso, os caminhões se tornaram o principal meio de transporte da produção agrícola. Atualmente, mais da metade da safra brasileira ainda é transportada por estradas.</p>
+                </div>
+                <div class="space-y-8">
+                    <div>
+                        <h4 class="font-semibold text-emerald-400 mb-3 flex items-center gap-x-2"><i class="fa-solid fa-check"></i> Vantagens</h4>
+                        <ul class="grid grid-cols-1 gap-y-2 text-sm">
+                            <li class="flex gap-x-2"><span class="text-emerald-500 mt-1">•</span> Flexibilidade de rotas</li>
+                            <li class="flex gap-x-2"><span class="text-emerald-500 mt-1">•</span> Acesso a regiões rurais afastadas</li>
+                            <li class="flex gap-x-2"><span class="text-emerald-500 mt-1">•</span> Rapidez em curtas distâncias</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-red-400 mb-3 flex items-center gap-x-2"><i class="fa-solid fa-times"></i> Desvantagens</h4>
+                        <ul class="grid grid-cols-1 gap-y-2 text-sm">
+                            <li class="flex gap-x-2"><span class="text-red-500 mt-1">•</span> Alto custo do combustível</li>
+                            <li class="flex gap-x-2"><span class="text-red-500 mt-1">•</span> Estradas em más condições</li>
+                            <li class="flex gap-x-2"><span class="text-red-500 mt-1">•</span> Maior emissão de poluentes</li>
+                            <li class="flex gap-x-2"><span class="text-red-500 mt-1">•</span> Congestionamentos e atrasos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab-1" class="tab-content hidden">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold text-3xl tracking-tight mb-4 flex items-center gap-x-3">
+                        <i class="fa-solid fa-train text-emerald-500"></i> 
+                        Crescimento das Ferrovias
+                    </h3>
+                    <p class="text-zinc-400">Nos últimos anos, o transporte ferroviário começou a ganhar mais espaço no agronegócio brasileiro. Ferrovias como Ferronorte, Norte-Sul e FIOL (em construção) ajudam a reduzir custos e aumentar a capacidade de transporte.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-emerald-400 mb-4">Benefícios das ferrovias</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">Menor custo por tonelada transportada</div>
+                        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">Maior capacidade de carga</div>
+                        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">Menor impacto ambiental</div>
+                        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-5">Mais eficiência em longas distâncias</div>
+                    </div>
+                    <p class="text-xs text-zinc-500 mt-4">Apesar disso, a expansão ferroviária ainda ocorre lentamente devido ao alto custo das obras e à falta de investimentos suficientes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab-2" class="tab-content hidden">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold text-3xl tracking-tight mb-4 flex items-center gap-x-3">
+                        <i class="fa-solid fa-ship text-emerald-500"></i> 
+                        Expansão das Hidrovias
+                    </h3>
+                    <p class="text-zinc-400">As hidrovias também cresceram bastante no Brasil, principalmente nas regiões Norte e Centro-Oeste. O transporte hidroviário utiliza rios navegáveis e barcaças para levar os grãos até os portos.</p>
+                    <div class="mt-4 inline-flex items-center gap-x-2 bg-emerald-950 text-emerald-400 text-xs px-4 py-1.5 rounded-3xl font-medium">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Crescimento de +780% entre 2010 e 2023 (Conab)</span>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <h4 class="font-semibold text-emerald-400 mb-3">Principais vantagens</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex gap-x-2"><span class="text-emerald-500">•</span> Menor custo logístico</li>
+                            <li class="flex gap-x-2"><span class="text-emerald-500">•</span> Grande capacidade de transporte</li>
+                            <li class="flex gap-x-2"><span class="text-emerald-500">•</span> Menor consumo de combustível</li>
+                            <li class="flex gap-x-2"><span class="text-emerald-500">•</span> Redução do trânsito nas rodovias</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-amber-400 mb-3">Problemas enfrentados</h4>
+                        <ul class="space-y-2 text-sm text-zinc-400">
+                            <li class="flex gap-x-2"><span class="text-amber-500">•</span> Falta de dragagem dos rios</li>
+                            <li class="flex gap-x-2"><span class="text-amber-500">•</span> Períodos de seca</li>
+                            <li class="flex gap-x-2"><span class="text-amber-500">•</span> Infraestrutura insuficiente</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="tab-3" class="tab-content hidden">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-bold text-3xl tracking-tight mb-4 flex items-center gap-x-3">
+                        <i class="fa-solid fa-anchor text-emerald-500"></i> 
+                        Desenvolvimento dos Portos do Arco Norte
+                    </h3>
+                    <p class="text-zinc-400">Outro grande avanço foi o crescimento dos portos do chamado “Arco Norte”, localizados nas regiões Norte e Nordeste do Brasil. Esses portos aproximam a produção do Centro-Oeste dos mercados internacionais, reduzindo distâncias e custos.</p>
+                </div>
+                <div class="bg-zinc-900 border border-zinc-800 rounded-3xl p-8">
+                    <div class="text-center">
+                        <div class="text-7xl font-bold text-emerald-500 tracking-tighter">35%+</div>
+                        <div class="text-sm font-medium tracking-widest text-emerald-400 mt-1">DAS EXPORTAÇÕES DE GRÃOS EM 2024</div>
+                        <p class="text-xs text-zinc-500 mt-6">Os portos do Arco Norte responderam por mais de 35% das exportações de grãos do país.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principais Avanços -->
+    <section id="avancos" class="bg-zinc-900 py-16 border-y border-zinc-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <div class="uppercase tracking-[2px] text-emerald-500 text-xs font-bold mb-3">Progresso</div>
+                <h2 class="text-5xl font-bold tracking-tighter">Principais Avanços</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group hover:border-emerald-900 transition-colors">
+                    <div class="w-12 h-12 bg-emerald-950 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-900 transition-colors">
+                        <i class="fa-solid fa-satellite text-emerald-400 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-2xl tracking-tight mb-3">Modernização da Logística</h3>
+                    <p class="text-zinc-400 text-[15px]">Uso de tecnologias como rastreamento por GPS, sistemas digitais de controle, monitoramento em tempo real e inteligência artificial na logística.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group hover:border-emerald-900 transition-colors">
+                    <div class="w-12 h-12 bg-emerald-950 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-900 transition-colors">
+                        <i class="fa-solid fa-link text-emerald-400 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-2xl tracking-tight mb-3">Integração Multimodal</h3>
+                    <p class="text-zinc-400 text-[15px]">Integração entre diferentes meios: caminhões + trens, caminhões + hidrovias e ferrovias + portos. Isso reduz custos e aumenta a eficiência logística.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group hover:border-emerald-900 transition-colors">
+                    <div class="w-12 h-12 bg-emerald-950 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-900 transition-colors">
+                        <i class="fa-solid fa-ship text-emerald-400 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-2xl tracking-tight mb-3">Crescimento da Capacidade Portuária</h3>
+                    <p class="text-zinc-400 text-[15px]">A Lei dos Portos contribuiu para o crescimento dos terminais privados e da movimentação de cargas nos portos brasileiros.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group hover:border-emerald-900 transition-colors">
+                    <div class="w-12 h-12 bg-emerald-950 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-emerald-900 transition-colors">
+                        <i class="fa-solid fa-globe text-emerald-400 text-3xl"></i>
+                    </div>
+                    <h3 class="font-bold text-2xl tracking-tight mb-3">Expansão do Arco Norte</h3>
+                    <p class="text-zinc-400 text-[15px]">Os portos do Arco Norte aproximam a produção do Centro-Oeste dos mercados internacionais, reduzindo distâncias e custos logísticos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principais Desafios -->
+    <section id="desafios" class="max-w-6xl mx-auto px-6 pt-20 pb-16">
+        <div class="text-center mb-12">
+            <div class="uppercase tracking-[2px] text-red-500 text-xs font-bold mb-3">Obstáculos</div>
+            <h2 class="text-5xl font-bold tracking-tighter">Principais Desafios</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="border border-zinc-800 rounded-3xl p-8">
+                <div class="flex items-center gap-x-4 mb-5">
+                    <i class="fa-solid fa-road text-3xl text-red-400"></i>
+                    <h3 class="font-bold text-2xl">Dependência Excessiva das Rodovias</h3>
+                </div>
+                <p class="text-zinc-400">Mesmo com avanços, o Brasil ainda depende muito dos caminhões. Isso aumenta o preço do frete, o consumo de diesel, o desgaste das estradas e o risco de atrasos.</p>
+            </div>
+
+            <div class="border border-zinc-800 rounded-3xl p-8">
+                <div class="flex items-center gap-x-4 mb-5">
+                    <i class="fa-solid fa-exclamation-triangle text-3xl text-red-400"></i>
+                    <h3 class="font-bold text-2xl">Estradas Precárias</h3>
+                </div>
+                <p class="text-zinc-400">Muitas rodovias apresentam buracos, falta de pavimentação, má sinalização e problemas de segurança. Isso aumenta os custos operacionais e o tempo de viagem.</p>
+            </div>
+
+            <div class="border border-zinc-800 rounded-3xl p-8">
+                <div class="flex items-center gap-x-4 mb-5">
+                    <i class="fa-solid fa-clock text-3xl text-red-400"></i>
+                    <h3 class="font-bold text-2xl">Gargalos Logísticos</h3>
+                </div>
+                <p class="text-zinc-400">Nos períodos de colheita ocorre falta de caminhões, filas em portos, congestionamentos e aumento do frete. Em algumas regiões, o valor do frete pode subir entre 20% e 30% durante a safra.</p>
+            </div>
+
+            <div class="border border-zinc-800 rounded-3xl p-8">
+                <div class="flex items-center gap-x-4 mb-5">
+                    <i class="fa-solid fa-warehouse text-3xl text-red-400"></i>
+                    <h3 class="font-bold text-2xl">Falta de Armazenagem</h3>
+                </div>
+                <p class="text-zinc-400">O Brasil ainda possui déficit de silos e armazéns. Com isso, parte da produção fica parada, caminhões são usados como “armazéns móveis” e o escoamento fica mais lento.</p>
+            </div>
+
+            <div class="border border-zinc-800 rounded-3xl p-8 lg:col-span-2">
+                <div class="flex items-center gap-x-4 mb-5">
+                    <i class="fa-solid fa-cloud-sun-rain text-3xl text-red-400"></i>
+                    <h3 class="font-bold text-2xl">Problemas Ambientais e Climáticos</h3>
+                </div>
+                <p class="text-zinc-400">Secas, enchentes e mudanças climáticas afetam hidrovias, estradas, produção agrícola e tempo de transporte. Isso gera prejuízos e insegurança logística.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perspectivas para o Futuro -->
+    <section id="perspectivas" class="bg-zinc-900 py-16 border-y border-zinc-800">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="max-w-3xl mb-12">
+                <div class="uppercase tracking-[2px] text-emerald-500 text-xs font-bold mb-3">Futuro</div>
+                <h2 class="text-5xl font-bold tracking-tighter">Perspectivas para o Futuro</h2>
+                <p class="text-lg text-zinc-400 mt-3">Para melhorar o escoamento da safra, o Brasil precisa investir em:</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-x-12 gap-y-8 text-[15px]">
+                <div class="flex gap-x-5">
+                    <div class="mt-1"><i class="fa-solid fa-check-circle text-emerald-500 text-xl"></i></div>
+                    <div>Investir em ferrovias e hidrovias</div>
+                </div>
+                <div class="flex gap-x-5">
+                    <div class="mt-1"><i class="fa-solid fa-check-circle text-emerald-500 text-xl"></i></div>
+                    <div>Melhorar as rodovias existentes</div>
+                </div>
+                <div class="flex gap-x-5">
+                    <div class="mt-1"><i class="fa-solid fa-check-circle text-emerald-500 text-xl"></i></div>
+                    <div>Ampliar os portos e terminais</div>
+                </div>
+                <div class="flex gap-x-5">
+                    <div class="mt-1"><i class="fa-solid fa-check-circle text-emerald-500 text-xl"></i></div>
+                    <div>Modernizar armazéns e silos</div>
+                </div>
+                <div class="flex gap-x-5">
+                    <div class="mt-1"><i class="fa-solid fa-check-circle text-emerald-500 text-xl"></i></div>
+                    <div>Incentivar a integração multimodal</div>
+                </div>
+                <div class="flex gap-x-5">
+                    <div class="mt-1"><i class="fa-solid fa-check-circle text-emerald-500 text-xl"></i></div>
+                    <div>Investir em tecnologia logística</div>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-zinc-950 border border-zinc-800 rounded-3xl p-8 text-center">
+                <p class="text-lg">Especialistas apontam que <span class="font-semibold text-emerald-400">a logística eficiente será fundamental</span> para manter a competitividade do agronegócio brasileiro nos próximos anos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conclusão -->
+    <section class="max-w-4xl mx-auto px-6 py-20 text-center">
+        <h2 class="text-4xl font-bold tracking-tighter mb-8">Conclusão</h2>
+        <div class="max-w-3xl mx-auto text-lg text-zinc-300 space-y-6">
+            <p>A evolução do transporte no escoamento da safra brasileira trouxe avanços importantes, como o crescimento das hidrovias, o fortalecimento das ferrovias e a modernização dos portos.</p>
+            <p>Mesmo assim, o país ainda enfrenta desafios estruturais significativos, principalmente pela dependência do transporte rodoviário e pela falta de infraestrutura adequada.</p>
+            <p class="font-medium">Com o aumento constante da produção agrícola, investir em logística tornou-se essencial para reduzir custos, evitar desperdícios e garantir que o Brasil continue sendo uma das maiores potências agrícolas do mundo.</p>
+        </div>
+    </section>
+
+    <!-- Footer / Referências -->
+    <footer class="bg-zinc-950 border-t border-zinc-900 py-14">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between gap-y-10">
+                <div>
+                    <div class="flex items-center gap-x-3 mb-4">
+                        <div class="w-9 h-9 bg-emerald-600 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-truck text-white"></i>
+                        </div>
+                        <span class="font-bold text-xl">Escoamento da Safra</span>
+                    </div>
+                    <p class="text-xs text-zinc-500 max-w-xs">Site educativo baseado no documento "Evolução do Transporte no Escoamento da Safra: Avanços e Desafios no Brasil"</p>
+                </div>
+
+                <div>
+                    <div class="text-xs uppercase tracking-widest text-zinc-500 mb-4 font-medium">Referências</div>
+                    <ul class="text-sm space-y-1.5 text-zinc-400">
+                        <li>Companhia Nacional de Abastecimento (Conab)</li>
+                        <li>Embrapa</li>
+                        <li>Agro Estadão</li>
+                        <li>Portal do Agronegócio</li>
+                        <li>ESALQ-LOG/USP</li>
+                        <li>Ministério da Infraestrutura</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-14 pt-8 border-t border-zinc-900 text-center text-xs text-zinc-500">
+                Conteúdo adaptado para fins educacionais • 2026
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

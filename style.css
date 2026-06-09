@@ -1,0 +1,85 @@
+/* Custom Styles for Escoamento da Safra Website */
+
+:root {
+    --primary: #10b981;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar active link */
+nav a {
+    position: relative;
+}
+
+nav a:hover {
+    color: #10b981;
+}
+
+/* Tab buttons */
+.tab-btn {
+    background-color: transparent;
+    color: #a1a1aa;
+    transition: all 0.2s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn.active {
+    color: #fff;
+    border-bottom: 3px solid #10b981;
+    background-color: #18181b;
+}
+
+.tab-btn:hover:not(.active) {
+    color: #d4d4d8;
+    background-color: #27251f;
+}
+
+/* Tab content animation */
+.tab-content {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Card hover effects */
+.bg-zinc-950.border.border-zinc-800 {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bg-zinc-950.border.border-zinc-800:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* Mobile menu */
+#mobile-menu {
+    animation: slideDown 0.3s ease forwards;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom prose styles */
+.prose p {
+    line-height: 1.75;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .text-6xl {
+        font-size: 3.2rem;
+        line-height: 1.1;
+    }
+    
+    .text-5xl {
+        font-size: 2.6rem;
+    }
+}
